@@ -1,5 +1,3 @@
-Welcome to the kflow wiki!
-
 Kflow is a knowledge management tool geared towards neurodivergent learners. The UI features a knowledge graph with powerful operations such as: chart a learning path, control difficulty levels when learning (easy, normal, hard), compare knowledge graphs together and many more.
 
 
